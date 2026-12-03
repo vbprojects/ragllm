@@ -2,3 +2,6 @@ chat_models/
 embedding_models/
 SimilaritySearch.jl/
 transformers_env/
+.venv/
+data/chunks.arrow
+cross-encoder-models/
